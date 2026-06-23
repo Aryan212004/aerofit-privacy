@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AERO-FIT – Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy:      #0A1628;
+      --navy-mid:  #102040;
+      --navy-light:#1A3A5C;
+      --accent:    #1B6FEB;
+      --accent-lt: #4A9AFF;
+      --white:     #FFFFFF;
+      --off-white: #F0F4FF;
+      --grey:      #8AA0BC;
+      --grey-lt:   #D0DCF0;
+      --green:     #00C9A7;
+      --orange:    #FF6B35;
+      --purple:    #6B4EFF;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--off-white);
+      color: var(--navy);
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--navy);
+      border-radius: 0 0 36px 36px;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .logo-icon {
+      width: 44px; height: 44px;
+      background: var(--accent);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+    }
+
+    .logo-text {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: 2px;
+    }
+
+    .logo-text span { color: var(--accent-lt); }
+
+    header h1 {
+      color: var(--white);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      margin-bottom: 12px;
+    }
+
+    .date-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--navy-mid);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 6px 14px;
+      color: var(--grey);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ── Main content ── */
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    /* ── Intro card ── */
+    .intro-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 24px;
+      border-left: 4px solid var(--accent);
+      box-shadow: 0 2px 12px rgba(10,22,40,0.06);
+    }
+
+    .intro-card p {
+      color: var(--grey);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* ── Section cards ── */
+    .section {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(10,22,40,0.04);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-icon {
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .section h2 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.4px;
+    }
+
+    .section p, .section ul {
+      color: var(--grey);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .section ul {
+      padding-left: 4px;
+      list-style: none;
+    }
+
+    .section ul li {
+      padding: 3px 0 3px 16px;
+      position: relative;
+    }
+
+    .section ul li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .section p + p { margin-top: 10px; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: var(--navy);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      color: var(--grey);
+      font-size: 13px;
+      margin-bottom: 16px;
+    }
+
+    .contact-email {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 24px;
+      border-radius: 24px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .contact-email:hover { background: var(--accent-lt); }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--grey);
+      font-size: 12px;
+    }
+
+    @media (max-width: 480px) {
+      header { padding: 36px 20px 32px; }
+      .logo-text { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🏋️</div>
+    <div class="logo-text">AERO<span>-FIT</span></div>
+  </div>
+  <h1>Privacy Policy</h1>
+  <div class="date-badge">
+    📅 Last updated: June 2026
+  </div>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    <p>Aero-Fit ("we", "us", "our") operates the AERO-FIT mobile application. This Privacy Policy informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#EBF2FF;">📋</div>
+      <h2>1. DATA WE COLLECT</h2>
+    </div>
+    <ul>
+      <li><strong>Account Information:</strong> Name, email address, password</li>
+      <li><strong>Profile Data:</strong> Age, weight, height, fitness goals</li>
+      <li><strong>Health & Fitness Data:</strong> Steps, heart rate, BMI, workout history — synced from Apple Health with your permission</li>
+      <li><strong>Payment Information:</strong> Processed securely via Razorpay for gym membership payments</li>
+      <li><strong>Device Identifiers:</strong> FCM token for push notifications</li>
+      <li><strong>Usage Data:</strong> App interactions, features used, crash reports</li>
+      <li><strong>Meal Data:</strong> Food logs and meal images you submit for AI analysis</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#E8FFF8;">⚙️</div>
+      <h2>2. HOW WE USE YOUR DATA</h2>
+    </div>
+    <ul>
+      <li>To provide and maintain the AERO-FIT service</li>
+      <li>To manage your gym membership and process payments</li>
+      <li>To sync and display your fitness and health statistics</li>
+      <li>To send push notifications about gym updates and membership status</li>
+      <li>To power AI-based meal scanning and nutritional analysis</li>
+      <li>To provide customer support and resolve issues</li>
+      <li>To improve app performance and fix bugs</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#FFF3EE;">🔒</div>
+      <h2>3. DATA SECURITY</h2>
+    </div>
+    <p>All data is transmitted over HTTPS with SSL/TLS encryption. Passwords are hashed using industry-standard algorithms. We regularly audit our security practices.</p>
+    <p>While we strive to use commercially acceptable means to protect your personal data, no method of transmission over the internet is 100% secure.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#F3EFFF;">🤝</div>
+      <h2>4. THIRD-PARTY SERVICES</h2>
+    </div>
+    <p>We do not sell or rent your personal data to third parties. We use the following trusted services to operate our app:</p>
+    <ul>
+      <li><strong>Razorpay</strong> — Secure payment processing</li>
+      <li><strong>Firebase (Google)</strong> — Push notifications and authentication</li>
+      <li><strong>Cloudinary</strong> — Secure image storage</li>
+      <li><strong>Google Gemini API</strong> — AI-powered meal analysis</li>
+    </ul>
+    <p>Each service operates under their own privacy policies and data protection agreements.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#EBF2FF;">🗓️</div>
+      <h2>5. DATA RETENTION</h2>
+    </div>
+    <ul>
+      <li><strong>Account Data:</strong> Retained until you delete your account</li>
+      <li><strong>Workout & Health Data:</strong> Retained for 3 years or until deletion</li>
+      <li><strong>Payment Records:</strong> Retained as required by financial regulations</li>
+      <li><strong>Usage & Device Data:</strong> Retained for 1 year</li>
+    </ul>
+    <p>You may request deletion of your account and associated data at any time by contacting us.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#E8FFF8;">✅</div>
+      <h2>6. YOUR RIGHTS</h2>
+    </div>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of your personal data</li>
+      <li><strong>Correction:</strong> Update inaccurate information</li>
+      <li><strong>Deletion:</strong> Request removal of your account and data</li>
+      <li><strong>Data Portability:</strong> Export your fitness data</li>
+      <li><strong>Opt-out:</strong> Unsubscribe from marketing communications</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#FFF3EE;">👶</div>
+      <h2>7. CHILDREN'S PRIVACY</h2>
+    </div>
+    <p>AERO-FIT does not address anyone under the age of 13. We do not knowingly collect personal data from children under 13. If you believe your child has provided us with personal data, please contact us immediately and we will delete it promptly.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon" style="background:#F3EFFF;">🍪</div>
+      <h2>8. CHANGES TO THIS POLICY</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.</p>
+    <p>You are advised to review this Privacy Policy periodically for any changes.</p>
+  </div>
+
+  <div class="contact-card">
+    <h2>10. CONTACT US</h2>
+    <p>Have questions about this Privacy Policy? We're here to help.</p>
+    <a class="contact-email" href="mailto:gerathiaryan@gmail.com">gerathiaryan@gmail.com</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 AERO-FIT. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
